@@ -1,0 +1,6 @@
+{
+  "name": "Thriller Street",
+  "description": "Help Rand sprint down a midnight boulevard plastered with eerie posters while a fedora-clad pop-star pursuer chases right behind her. Jump, slide, and scream to escape.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
